@@ -1,10 +1,6 @@
 venv/
+data/
+results/
 __pycache__/
 *.pyc
-*.pkl
 *.pth
-.DS_Store
-results/
-data/raw/
-data/processed/
-*.log
